@@ -7,8 +7,7 @@ The solution integrates structured data, applies transformation logic, builds a 
 
 Data Warehouse Architecture
 
-The warehouse follows a layered architecture:<img width="1920" height="1080" alt="Screenshot (592)" src="https://github.com/user-attachments/assets/55a4aa05-89ce-4301-89da-2858f41ee068" />
-
+The warehouse follows a layered architecture:
 
 🥉 Bronze Layer (Raw Data)
 
